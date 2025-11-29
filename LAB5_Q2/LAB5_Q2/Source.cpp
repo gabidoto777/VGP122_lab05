@@ -53,15 +53,16 @@ public:
 	void display() {
 		std::cout << numerator << "/" << denominator << std::endl;
 	}
+
+	// Function to convert Rational to double
+	double toDouble() {
+		return static_cast<double>(numerator) / denominator;
+	}
 };
 
 int main() {
 	Rational r1(2, 4); // Initializes to 1/2
-	Rational r2(3, 9); // Initializes to 1/3
-	std::cout << "Rational 1: ";
-	r1.display();
-	std::cout << "Rational 2: ";
-	r2.display();
+	Rational r2(3, 6); // Initializes to 1/2
 	Rational sum = r1.add(r2);
 	std::cout << "Sum: ";
 	sum.display();
@@ -74,5 +75,7 @@ int main() {
 	Rational quotient = r1.divide(r2);
 	std::cout << "Quotient: ";
 	quotient.display();
+	std::cout << "Rational r1 as double: " << r1.toDouble() << std::endl;
+	std::cout << "Rational r2 as double: " << r2.toDouble() << std::endl;
 	return 0;
 }
