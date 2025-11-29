@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\algab\\OneDrive\\Desktop\\vgp122_L05\\LAB5_Q1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C34B82A8-C4B2-4749-829A-2333A3ECB35D}|LAB5_Q1\\LAB5_Q1.vcxproj|C:\\Users\\algab\\OneDrive\\Desktop\\vgp122_L05\\LAB5_Q1\\LAB5_Q1\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C34B82A8-C4B2-4749-829A-2333A3ECB35D}|LAB5_Q1\\LAB5_Q1.vcxproj|solutionrelative:LAB5_Q1\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Source.cpp",
+              "DocumentMoniker": "C:\\Users\\algab\\OneDrive\\Desktop\\vgp122_L05\\LAB5_Q1\\LAB5_Q1\\Source.cpp",
+              "RelativeDocumentMoniker": "LAB5_Q1\\Source.cpp",
+              "ToolTip": "C:\\Users\\algab\\OneDrive\\Desktop\\vgp122_L05\\LAB5_Q1\\LAB5_Q1\\Source.cpp*",
+              "RelativeToolTip": "LAB5_Q1\\Source.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-29T02:06:39.266Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
